@@ -63,7 +63,9 @@ nav.top a.on{box-shadow:inset 0 0 0 1px var(--azul-claro)}
 .hero .mark{justify-self:center;width:min(360px,70vw);position:relative}
 .grifo{width:100%;height:auto;overflow:visible;filter:drop-shadow(0 30px 60px rgba(116,112,219,.25))}
 .grifo.go{animation:float 7s 4.2s ease-in-out infinite}
-.grifo{cursor:pointer}
+.grifo{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.grifo:focus{outline:none}
+.grifo:focus-visible{outline:2px solid var(--azul-claro);outline-offset:8px;border-radius:12px}
 .grifo path{fill:var(--azul-claro);fill-opacity:0;stroke:var(--azul-claro);stroke-width:1.6;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
 .grifo.go path{animation:draw 3s .2s cubic-bezier(.55,.1,.35,1) forwards,fillin 1.2s 3s ease forwards}
 @keyframes draw{to{stroke-dashoffset:0}}@keyframes fillin{to{fill-opacity:1;stroke-width:0}}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
