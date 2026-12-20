@@ -1,0 +1,10 @@
+{
+  // Publicação do manual na Cloudflare (Workers com arquivos estáticos).
+  // A Cloudflare lê este arquivo a cada envio para a branch main.
+  "name": "neogrifo-marca",
+  "compatibility_date": "2026-12-17",
+  "assets": {
+    "directory": "./public",
+    "html_handling": "auto-trailing-slash"
+  }
+}
