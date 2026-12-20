@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.className="js"</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Identidade Visual · Neogrifo Studio</title>
+<meta name="claude:search" content="Manual de identidade visual de uma agência de marketing e audiovisual, em página única de rolagem. Mostra versões do logo, área de respiro, usos proibidos, paleta de cores com códigos copiáveis, tipografia, direção de foto e vídeo, aplicações, checklist e downloads. Visual escuro com acento violeta, no estilo de brand guidelines online.">
+<link rel="icon" href="logos/neogrifo-simbolo-preta.svg">
+<link rel="preload" href="fonts/michroma.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Michroma";src:url(fonts/michroma.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Plus Jakarta Sans";src:url(fonts/plus-jakarta-sans.woff2) format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
+:root{
+  --preto:#090A0D; --chumbo:#1A1D24; --branco:#FFFFFF; --prata:#E2E8F0;
+  --azul:#373494; --azul-claro:#7470DB; --cinza:#6B7280; --verde:#157A52; --vermelho:#D14343;
+  --max:1120px; --r:14px;
+  --t-display:'Michroma',sans-serif; --t-body:'Plus Jakarta Sans',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:72px}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{font-family:var(--t-body);color:var(--preto);background:var(--branco);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+section{padding:88px 0}
+.dark{background:var(--preto);color:var(--branco)}
+.soft{background:#F5F7FA}
+
+/* Títulos */
+.kicker{font-family:var(--t-display);font-size:12px;letter-spacing:.18em;color:var(--azul);text-transform:uppercase;margin-bottom:14px;display:flex;align-items:center;gap:12px}
+.dark .kicker{color:var(--azul-claro)}
+.kicker::before{content:"";width:28px;height:1px;background:currentColor}
+h2{font-family:var(--t-display);font-weight:400;text-transform:uppercase;font-size:clamp(22px,4vw,34px);line-height:1.25;letter-spacing:.02em;margin-bottom:16px}
+h3{font-size:17px;font-weight:700;margin-bottom:6px}
+.lead{font-size:17px;color:#3A3F4A;max-width:680px;margin-bottom:40px}
+.dark .lead{color:#B8BFCC}
+.note{font-size:13px;color:var(--cinza)}
+.dark .note{color:#8A93A3}
+
+/* Navegação */
+nav.top{position:sticky;top:0;z-index:50;background:rgba(9,10,13,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid #22262F}
+nav.top .wrap{display:flex;align-items:center;gap:20px;height:60px}
+nav.top .brand{flex:0 0 auto;display:flex;align-items:center}
+nav.top .brand img{height:26px;width:auto}
+nav.top ul{list-style:none;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+nav.top ul::-webkit-scrollbar{display:none}
+nav.top a{display:block;white-space:nowrap;text-decoration:none;color:#B8BFCC;font-size:13px;font-weight:600;padding:8px 12px;border-radius:99px;transition:.2s}
+nav.top a:hover,nav.top a.on{color:#fff;background:#22262F}
+nav.top a.on{box-shadow:inset 0 0 0 1px var(--azul-claro)}
+
+/* Abertura */
+.hero{min-height:88vh;display:flex;align-items:center;position:relative;overflow:hidden;padding:72px 0}
+.hero .grid-bg{position:absolute;inset:0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse at 70% 40%,#000 20%,transparent 75%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero h1{font-family:var(--t-display);font-weight:400;text-transform:uppercase;font-size:clamp(26px,5vw,48px);line-height:1.15;letter-spacing:.02em;margin:18px 0 20px}
+.hero h1 span{color:var(--azul-claro)}
+.hero p{color:#B8BFCC;max-width:480px;font-size:17px}
+.hero .meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.chip{font-size:12px;font-weight:600;padding:6px 12px;border-radius:99px;border:1px solid #2C313C;color:#B8BFCC}
+.hero .mark{justify-self:center;width:min(360px,70vw);position:relative}
+.grifo{width:100%;height:auto;overflow:visible;filter:drop-shadow(0 30px 60px rgba(116,112,219,.25))}
+.grifo.go{animation:float 7s 4.2s ease-in-out infinite}
+.grifo{cursor:pointer}
+.grifo path{fill:var(--azul-claro);fill-opacity:0;stroke:var(--azul-claro);stroke-width:1.6;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
+.grifo.go path{animation:draw 3s .2s cubic-bezier(.55,.1,.35,1) forwards,fillin 1.2s 3s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}@keyframes fillin{to{fill-opacity:1;stroke-width:0}}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.hero .halo{position:absolute;inset:-20%;background:radial-gradient(circle,rgba(116,112,219,.22),transparent 60%);animation:pulse 6s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.6;transform:scale(1)}50%{opacity:1;transform:scale(1.06)}}
+.scroll-cue{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);width:22px;height:36px;border:1.5px solid #3A3F4A;border-radius:12px}
+.scroll-cue::after{content:"";position:absolute;left:50%;top:7px;width:3px;height:7px;margin-left:-1.5px;border-radius:2px;background:var(--azul-claro);animation:cue 1.8s infinite}
+@keyframes cue{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
+
+/* Cartões e grades */
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{border:1px solid #E3E7EE;border-radius:var(--r);padding:22px;background:#fff}
+.dark .card{background:var(--chumbo);border-color:#2A2F3A}
+.card p{font-size:14.5px;color:#4A5160}
+.dark .card p{color:#B8BFCC}
+
+/* Logo */
+.logo-stage{border-radius:var(--r);display:flex;align-items:center;justify-content:center;aspect-ratio:16/10;padding:12%;transition:background .4s}
+.logo-stage img{max-height:100%;width:auto;max-width:100%}
+.stage-light{background:#fff;border:1px solid #E3E7EE}
+.stage-dark{background:var(--preto)}
+.logo-card .info{padding:16px 2px 0}
+.logo-card .tag{font-family:var(--t-display);font-size:11px;letter-spacing:.14em;color:var(--azul);text-transform:uppercase}
+.toggle{display:inline-flex;background:#EEF1F5;border-radius:99px;padding:4px;margin-bottom:22px}
+.toggle button{border:0;background:transparent;font:600 13px var(--t-body);padding:8px 16px;border-radius:99px;cursor:pointer;color:#4A5160}
+.toggle button.on{background:var(--preto);color:#fff}
+.rule-bar{margin-top:20px;display:flex;gap:12px;flex-wrap:wrap}
+.rule-bar div{flex:1 1 240px;display:flex;gap:12px;align-items:center;padding:14px 16px;border-radius:12px;font-size:14px}
+.rule-bar .sw{width:28px;height:28px;border-radius:8px;flex:0 0 auto}
+
+/* Respiro */
+
+.ex{background:#fff;border:1px solid #E3E7EE;border-radius:var(--r);padding:28px 16px;display:flex;align-items:center;justify-content:center;margin-bottom:14px;min-height:190px}
+.ex-in{display:flex;flex-direction:column;align-items:center}
+.ex .txt{font-size:12px;font-weight:600;color:#4A5160;background:#EEF1F5;padding:4px 10px;border-radius:6px}
+.zone{padding:12px;outline:1.5px dashed var(--azul-claro);background:repeating-linear-gradient(45deg,rgba(116,112,219,.08) 0 6px,transparent 6px 12px)}
+.zone img{height:42px;width:auto;background:#fff}
+.tight .zone{padding:0;outline-color:var(--vermelho);background:none}
+.tight .txt{margin:-4px 0;position:relative;z-index:1}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px}
+.dot.ok{background:var(--verde)}.dot.no{background:var(--vermelho)}
+.minrow{display:flex;align-items:center;gap:16px;padding:12px 0;border-top:1px solid #EEF1F5;font-size:14px}
+.minrow img{flex:0 0 auto}
+.minrow b{color:var(--azul)}
+.mm{font-family:var(--t-display);font-size:18px;color:var(--azul);min-width:88px}
+/* Usos proibidos */
+.dont .stage{position:relative;background:#F5F7FA;border-radius:12px;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;overflow:hidden;margin-bottom:14px}
+.dont .stage img{height:46%;width:auto}
+.dont .stage::after{content:"";position:absolute;top:10px;right:10px;width:26px;height:26px;border-radius:50%;background:var(--vermelho) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke='white' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M7 7l10 10M17 7L7 17'/%3E%3C/svg%3E") center/14px no-repeat}
+.dont h3{font-size:15px}
+
+/* Cores */
+.swatch{border-radius:var(--r);overflow:hidden;border:1px solid #E3E7EE;background:#fff;cursor:pointer;transition:transform .25s,box-shadow .25s;text-align:left;font:inherit;color:inherit;width:100%}
+.swatch:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(9,10,13,.12)}
+.swatch .chip-c{height:130px;position:relative}
+.swatch .chip-c span{position:absolute;bottom:12px;left:14px;font:600 11px var(--t-body);letter-spacing:.08em;text-transform:uppercase;padding:4px 8px;border-radius:6px;background:rgba(9,10,13,.78);color:#fff}
+.swatch .chip-c.lightc span{background:var(--preto);color:#fff}
+.swatch .d{padding:14px 16px}
+.swatch .nm-c{display:block;font-size:15px;font-weight:700;margin-bottom:4px}
+.swatch .codes{font-size:12.5px;color:#4A5160;line-height:1.7}
+.swatch .codes b{font-weight:700;color:var(--preto)}
+.swatch .use{font-size:12.5px;color:var(--cinza);margin-top:8px}
+.ratio{display:flex;height:64px;border-radius:var(--r);overflow:hidden;margin:8px 0 12px}
+.ratio div{display:flex;align-items:flex-end;padding:10px 12px;font:700 13px var(--t-body)}
+.contrast{display:grid;gap:10px}
+.contrast div{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-radius:12px;font-weight:600;font-size:14px}
+.contrast .ok,.contrast .no{font-size:12px;font-weight:700;padding:4px 10px;border-radius:99px;background:#fff;white-space:nowrap}
+.contrast .ok{color:var(--verde)} .contrast .no{color:var(--vermelho)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--preto);color:#fff;font-size:14px;font-weight:600;padding:12px 18px;border-radius:99px;opacity:0;transition:.3s;pointer-events:none;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+.use-block{margin-top:44px}
+.use-block .note b{color:var(--preto)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.mode{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid #E3E7EE;border-radius:var(--r);padding:16px}
+.mini{width:104px;flex:0 0 auto;aspect-ratio:4/5;border-radius:10px;padding:11px;display:flex;flex-direction:column;gap:5px;position:relative}
+.mini span{display:block;border-radius:3px}
+.mini .t{height:7px}.mini .l{height:4px;width:86%}.mini .bx{height:34%;border-radius:6px;margin:3px 0}
+.mini i{position:absolute;left:11px;bottom:11px;width:38%;height:9%;border-radius:99px}
+.legend{display:flex;flex-direction:column;gap:7px;font-size:13px;color:#4A5160}
+.legend b{font-size:14px;color:var(--preto)}
+.legend span{display:flex;gap:8px;align-items:flex-start}
+.legend em{flex:0 0 auto;width:14px;height:14px;border-radius:4px;margin-top:2px}
+.combos{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.combo{border-radius:12px;padding:14px;min-height:96px;display:flex;flex-direction:column;justify-content:space-between;gap:10px}
+.combo .s{font-weight:700;font-size:15px;line-height:1.3}
+.combo .m{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:11.5px}
+.combo .bd{font-size:11px;font-weight:700;padding:3px 8px;border-radius:99px;background:#fff;white-space:nowrap}
+.bd.ok{color:var(--verde)}.bd.no{color:var(--vermelho)}
+@media (max-width:860px){.split{grid-template-columns:1fr}.combos{grid-template-columns:repeat(2,1fr)}}
+/* Tipografia */
+.type-spec{border-radius:var(--r);padding:28px;background:var(--chumbo);overflow:hidden}
+.type-spec .big{font-size:clamp(46px,9vw,88px);line-height:1;margin:14px 0}
+.type-spec .chars{color:#8A93A3;font-size:15px;word-break:break-all}
+.f-mich{font-family:var(--t-display);text-transform:uppercase}
+.scale{margin-top:24px;border-top:1px solid #2A2F3A}
+.scale div{display:grid;grid-template-columns:120px 1fr 90px;align-items:baseline;gap:16px;padding:14px 0;border-bottom:1px solid #2A2F3A}
+.scale .lv{font-size:12px;color:#8A93A3;text-transform:uppercase;letter-spacing:.08em}
+.scale .sz{font-size:12px;color:var(--azul-claro);text-align:right;font-weight:700}
+
+/* Imagem */
+.art .ico{width:42px;height:42px;border-radius:12px;background:rgba(116,112,219,.14);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.art .ico svg{width:22px;height:22px;stroke:var(--azul-claro);fill:none;stroke-width:1.8}
+.art .avoid{margin-top:12px;font-size:13px;color:#E8A0A0}
+.banner{margin-top:24px;padding:18px 20px;border-radius:12px;border:1px solid #2A2F3A;font-weight:600;display:flex;gap:12px;align-items:center}
+
+/* Vídeo */
+.frame{position:relative;aspect-ratio:16/9;border-radius:var(--r);overflow:hidden;background:
+ radial-gradient(ellipse at 30% 40%,#3a3550,transparent 60%),radial-gradient(ellipse at 80% 70%,#1f2a3a,transparent 55%),#111318}
+.frame .wm{position:absolute;top:5%;right:4%;height:4%;width:auto;opacity:.4}
+.frame .lt{position:absolute;left:6%;bottom:12%;color:#fff}
+.frame .lt .n{font-weight:700;font-size:clamp(14px,2.4vw,24px);opacity:0;transform:translateX(-14px)}
+.frame .lt .c{font-weight:500;font-size:clamp(11px,1.7vw,17px);color:var(--azul-claro);opacity:0;transform:translateX(-14px)}
+.frame.play .lt .n{animation:in .6s .3s forwards}.frame.play .lt .c{animation:in .6s .55s forwards}
+@keyframes in{to{opacity:1;transform:none}}
+.frame .safe{position:absolute;inset:5%;border:1px dashed rgba(255,255,255,.14);border-radius:6px}
+.replay{margin-top:12px;border:0;background:var(--chumbo);color:#fff;font:600 13px var(--t-body);padding:9px 16px;border-radius:99px;cursor:pointer}
+.specs{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.specs .card h3{font-family:var(--t-display);font-weight:400;font-size:12px;letter-spacing:.14em;color:var(--azul-claro);text-transform:uppercase;margin-bottom:12px}
+.specs ul{list-style:none;font-size:14px;color:#D5DAE3}
+.specs li{padding:6px 0;border-bottom:1px solid #2A2F3A}
+.specs li:last-child{border:0}
+
+.keep b{display:block;font-family:var(--t-display);font-weight:400;font-size:24px;color:var(--azul-claro);margin-bottom:10px}
+/* Aplicações */
+.mock{border-radius:12px;background:#F5F7FA;padding:22px;margin-bottom:14px;min-height:170px;display:flex;align-items:center;justify-content:center}
+.apps{grid-template-columns:2fr 2fr 1fr 1fr}
+.sig{background:#fff;border-radius:10px;padding:16px 18px;display:flex;gap:14px;align-items:center;box-shadow:0 6px 20px rgba(9,10,13,.06);width:100%}
+.sig img{height:48px;width:auto;flex:0 0 auto}
+.sig .nm{font-weight:700;font-size:14px;white-space:nowrap}.sig .cg{font-size:12px;color:var(--azul);font-weight:600}.sig .ct{font-size:11px;color:var(--cinza)}
+.card-biz{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.card-biz>div{width:162px;aspect-ratio:9/5;border-radius:6px;box-shadow:0 8px 20px rgba(9,10,13,.15)}
+.card-biz .f{background:var(--preto);display:flex;align-items:center;justify-content:center;padding:18px}
+.card-biz .f img{width:78%}
+.card-biz .v{background:#fff;position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:12px;font-size:7.5px;line-height:1.45;color:#3A3F4A}
+.card-biz .v b{font-size:10px;color:var(--preto)}
+.card-biz .v .c2{color:var(--cinza)}
+.card-biz .corner{position:absolute;top:10px;right:10px;height:16px;width:auto}
+.cover{width:128px;aspect-ratio:210/297;background:#fff;border-radius:4px;box-shadow:0 10px 24px rgba(9,10,13,.14);padding:14px 12px;display:flex;flex-direction:column;justify-content:space-between}
+.cover .cv-logo{width:70%;height:auto}
+.cover .cl{font-family:var(--t-display);font-size:10px;line-height:1.35;margin-top:3px}
+.cover .ln{width:24px;height:2px;background:var(--azul);margin-top:6px}
+.cover .sm{font-size:5.5px;color:var(--cinza);letter-spacing:.06em}
+.avatar{width:96px;height:96px;border-radius:50%;background:var(--preto);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(9,10,13,.18)}
+.avatar img{width:58%}
+@media (max-width:1000px){.apps{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:540px){.apps{grid-template-columns:1fr}.sig .nm{white-space:normal}}
+
+/* Checklist */
+.check{display:grid;gap:8px;counter-reset:c}
+.check label{display:flex;gap:14px;align-items:flex-start;padding:14px 16px;border-radius:12px;background:#fff;border:1px solid #E3E7EE;cursor:pointer;font-size:15px;transition:.2s}
+.check input{appearance:none;flex:0 0 auto;width:22px;height:22px;border-radius:7px;border:2px solid #C9CFDA;margin-top:1px;display:grid;place-items:center;cursor:pointer;transition:.2s}
+.check input:checked{background:var(--azul);border-color:var(--azul)}
+.check input:checked::after{content:"";width:6px;height:11px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.check label:has(input:checked){border-color:var(--azul);background:#F4F4FC}
+.progress{height:6px;border-radius:99px;background:#E3E7EE;margin:6px 0 20px;overflow:hidden}
+.progress div{height:100%;width:0;background:var(--azul);transition:width .4s}
+
+/* Downloads */
+.dl{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.dl .set{background:var(--chumbo);border:1px solid #2A2F3A;border-radius:var(--r);padding:18px}
+.dl .set h3{font-family:var(--t-display);font-weight:400;font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:14px}
+.dl .tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.dl .tile{border-radius:10px;overflow:hidden;border:1px solid #2A2F3A}
+.dl .tile .pv{height:64px;display:flex;align-items:center;justify-content:center;padding:10px}
+.dl .tile .pv img{max-height:100%;max-width:100%}
+.dl .tile .bt{display:flex;justify-content:space-between;align-items:center;padding:8px 10px;background:#14161C;font-size:12px;font-weight:600;color:#B8BFCC}
+.dl .tile .bt a{text-decoration:none;color:#fff;background:#2A2F3A;padding:3px 8px;border-radius:99px;font-size:11px;margin-left:4px}
+.dl .tile .bt a:hover{background:var(--azul-claro)}
+@media (max-width:860px){.dl{grid-template-columns:1fr}}
+footer{padding:40px 0;background:var(--preto);color:#8A93A3;font-size:13px;border-top:1px solid #22262F}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer img{height:22px;width:auto}
+
+/* Revelação ao rolar */
+.js .rv{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.js .rv.in{opacity:1;transform:none}
+
+@media (max-width:860px){
+  section{padding:64px 0}
+  .hero{min-height:auto;padding:56px 0 80px}
+  .hero .wrap{grid-template-columns:1fr}
+  .hero .mark{order:-1;width:min(220px,60vw)}
+  .g3,.g4,.specs{grid-template-columns:repeat(2,1fr)}
+  .scale div{grid-template-columns:90px 1fr 64px}
+}
+@media (max-width:540px){
+  .g2,.g3,.g4,.specs{grid-template-columns:1fr}
+  .dont.g3{grid-template-columns:repeat(2,1fr)}
+  .dont p{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .rv,.frame .lt .n,.frame .lt .c{opacity:1;transform:none}
+  .grifo path{fill-opacity:1;stroke-dashoffset:0;stroke-width:0}
+}
+@media print{
+  :root{--azul-claro:#373494}
+  nav.top,.scroll-cue,.replay,.toggle,.toast,.halo{display:none!important}
+  body{font-size:11pt}
+  .dark,.soft,footer,.type-spec,.card,.dl .set,.dl .tile .bt{background:#fff!important;color:var(--preto)!important}
+  .dark .lead,.dark .card p,.dark .note,.specs ul,.hero p,.chip{color:#3A3F4A!important}
+  .dark .card,.dl .set,.dl .tile{border-color:#D5DAE3!important}
+  .grifo{filter:none}.grifo path{fill:var(--preto)!important;fill-opacity:1;stroke-width:0}
+  .hero{min-height:auto}
+  .rv{opacity:1;transform:none}
+  section{padding:28px 0;break-inside:avoid-page}
+  .frame{border:1px solid #D5DAE3}
+}
+</style>
+</head>
+<body>
+
+<nav class="top" aria-label="Seções">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Início"><img src="logos/neogrifo-lateral-branca.svg" alt="Neogrifo Studio"></a>
+    <ul>
+      <li><a href="#logo">Logo</a></li>
+      <li><a href="#respiro">Respiro</a></li>
+      <li><a href="#proibido">Usos proibidos</a></li>
+      <li><a href="#cores">Cores</a></li>
+      <li><a href="#tipografia">Tipografia</a></li>
+      <li><a href="#imagem">Imagem</a></li>
+      <li><a href="#video">Vídeo</a></li>
+      <li><a href="#aplicacoes">Aplicações</a></li>
+      <li><a href="#checklist">Checklist</a></li>
+      <li><a href="#arquivos">Arquivos</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ABERTURA -->
+<header class="hero dark" id="inicio">
+  <div class="grid-bg"></div>
+  <div class="wrap">
+    <div>
+      <div class="kicker">Manual de identidade visual</div>
+      <h1>Como a Neogrifo <span>aparece</span> em cada peça</h1>
+      <p>Logo, cores, tipografia, imagem e vídeo. Consulte antes de criar, publicar, enviar ou imprimir qualquer material da agência.</p>
+      <div class="meta">
+        <span class="chip">Versão dez/2026</span>
+        <span class="chip">Uso interno</span>
+        <span class="chip">Leitura de 5 min</span>
+      </div>
+    </div>
+    <div class="mark"><div class="halo"></div><svg class="grifo" tabindex="0" viewBox="11.05 6.65 158.25 152.15" role="img" aria-label="Símbolo do grifo"><path pathLength="1" d="M12.23 6.65 L96.03 48.71 L105.76 75.88 L107.60 77.14 L119.52 44.74 L109.26 34.43 L147.06 34.68 L150.27 37.31 L152.82 40.61 L162.70 43.82 L164.84 49.77 L165.09 56.23 L158.09 52.49 L145.06 58.75 L156.26 96.95 L132.95 126.82 L131.09 150.19 L139.08 150.70 L143.51 156.82 L144.15 158.66 L123.21 158.65 L115.05 128.78 L74.15 114.65 L66.61 130.94 L45.26 139.16 L40.64 149.80 L48.50 150.20 L51.87 153.82 L54.07 158.65 L25.89 158.78 L34.72 130.62 L46.47 124.37 L51.01 108.17 L28.07 121.48 L15.88 114.43 L19.60 101.97 L33.76 93.37 L32.21 90.86 L21.75 89.11 L11.05 73.88 L34.09 79.94 L41.60 95.23 L24.90 105.77 L23.14 111.32 L28.26 114.17 L52.28 99.69 L64.35 94.14 L81.30 87.54 L78.08 85.92 L48.08 77.69 L40.06 63.30 L77.12 74.41 L76.05 70.58 L32.06 54.77 L24.87 36.33 L72.81 56.92 L71.81 53.05 L22.01 29.10 Z M75.98 118.88 L92.15 124.62 L87.06 134.41 L79.40 139.23 L81.55 143.68 L84.85 149.85 L87.60 149.81 L95.66 150.79 L99.59 158.01 L99.58 158.68 L77.27 158.63 L64.17 137.25 L68.01 134.36 L70.64 130.40 Z M145.80 115.97 L154.61 149.78 L164.02 150.83 L169.30 158.65 L148.42 158.80 L146.26 152.49 L141.91 147.69 L138.20 143.09 L135.56 137.51 L136.20 128.11 Z"/></svg></div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"></div>
+</header>
+
+<!-- LOGO -->
+<section id="logo">
+  <div class="wrap">
+    <div class="kicker rv">01 · Logo</div>
+    <h2 class="rv">Três versões, um mesmo grifo</h2>
+    <p class="lead rv">Use sempre o arquivo oficial. O logo não se recria, não se redesenha e não se monta com outra fonte.</p>
+    <div class="toggle rv" role="group" aria-label="Fundo">
+      <button class="on" data-bg="light" aria-pressed="true">Fundo claro</button>
+      <button data-bg="dark" aria-pressed="false">Fundo escuro</button>
+    </div>
+    <div class="grid g3">
+      <div class="logo-card rv">
+        <div class="logo-stage stage-light"><img data-light="logos/neogrifo-lateral-preta.svg" data-dark="logos/neogrifo-lateral-branca.svg" src="logos/neogrifo-lateral-preta.svg" alt="Logo lateral"></div>
+        <div class="info"><div class="tag">Lateral · preferencial</div><h3>Para a maioria dos usos</h3><p class="note">Assinatura de e-mail, cabeçalho de documento, rodapé de site e créditos de vídeo.</p></div>
+      </div>
+      <div class="logo-card rv">
+        <div class="logo-stage stage-light"><img data-light="logos/neogrifo-vertical-preta.svg" data-dark="logos/neogrifo-vertical-branca.svg" src="logos/neogrifo-vertical-preta.svg" alt="Logo vertical"></div>
+        <div class="info"><div class="tag">Vertical</div><h3>Para espaços quadrados</h3><p class="note">Cartão, adesivo, banner de evento e capa de proposta.</p></div>
+      </div>
+      <div class="logo-card rv">
+        <div class="logo-stage stage-light"><img data-light="logos/neogrifo-simbolo-preta.svg" data-dark="logos/neogrifo-simbolo-branca.svg" src="logos/neogrifo-simbolo-preta.svg" alt="Símbolo"></div>
+        <div class="info"><div class="tag">Símbolo</div><h3>Quando o nome já aparece</h3><p class="note">Avatar de rede social, favicon, marca d'água e selo.</p></div>
+      </div>
+    </div>
+    <div class="rule-bar rv">
+      <div style="background:#F5F7FA"><span class="sw" style="background:var(--preto)"></span><span><b>Fundo claro:</b> versão preta.</span></div>
+      <div style="background:#F5F7FA"><span class="sw" style="background:#fff;border:1px solid #D5DAE3"></span><span><b>Fundo escuro:</b> versão branca.</span></div>
+      <div style="background:#F5F7FA"><span class="sw" style="background:linear-gradient(135deg,var(--azul) 50%,var(--azul-claro) 50%)"></span><span><b>Logo azul:</b> em fundo claro. <b>Azul claro:</b> em fundo escuro.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- RESPIRO -->
+<section id="respiro" class="soft">
+  <div class="wrap">
+    <div class="kicker rv">02 · Respiro e tamanho</div>
+    <h2 class="rv">Um espaço mínimo em volta do logo</h2>
+    <p class="lead rv">A medida é a altura das letras de NEOGRIFO, chamada de X. Nenhum texto, imagem ou borda pode encostar no logo a menos de X.</p>
+    <p class="note rv" style="margin:-24px 0 28px">Com o símbolo sozinho, X é um quarto da altura do grifo.</p>
+    <div class="grid g2">
+      <div class="rv">
+        <div class="ex ok-ex"><div class="ex-in"><span class="txt">Texto da peça</span><div class="zone"><img src="logos/neogrifo-lateral-preta.svg" alt=""></div><span class="txt">Texto da peça</span></div></div>
+        <h3><span class="dot ok"></span>Certo</h3><p class="note">A faixa tracejada mostra o respiro. O texto começa logo depois dela.</p>
+      </div>
+      <div class="rv">
+        <div class="ex"><div class="ex-in tight"><span class="txt">Texto da peça</span><div class="zone bad"><img src="logos/neogrifo-lateral-preta.svg" alt=""></div><span class="txt">Texto da peça</span></div></div>
+        <h3><span class="dot no"></span>Errado</h3><p class="note">O texto invade o respiro e o logo fica espremido.</p>
+      </div>
+    </div>
+    <div class="grid g2" style="margin-top:36px">
+      <div class="card rv"><h3>Tamanho mínimo na tela</h3><div class="minrow"><img src="logos/neogrifo-lateral-preta.svg" alt="" style="width:120px"><span><b>120 px</b> de largura<br>logo completo</span></div><div class="minrow"><img src="logos/neogrifo-simbolo-preta.svg" alt="" style="height:16px;width:auto"><span><b>16 px</b> de altura<br>símbolo</span></div></div>
+      <div class="card rv"><h3>Tamanho mínimo no impresso</h3><div class="minrow"><span class="mm">25 mm</span><span>de largura<br>logo completo</span></div><div class="minrow"><span class="mm">8 mm</span><span>de altura<br>símbolo</span></div></div>
+    </div>
+    <p class="note rv" style="margin-top:14px">Se a peça não comporta o logo completo nesses tamanhos, use só o símbolo.</p>
+  </div>
+</section>
+
+<!-- USOS PROIBIDOS -->
+<section id="proibido">
+  <div class="wrap">
+    <div class="kicker rv">03 · Usos proibidos</div>
+    <h2 class="rv">O que nunca fazer com o logo</h2>
+    <p class="lead rv">Se a peça parece pedir um desses ajustes, ajuste o layout e mantenha o logo como está.</p>
+    <div class="grid g3 dont">
+      <div class="card rv"><div class="stage"><img src="logos/neogrifo-simbolo-preta.svg" alt="" style="transform:scaleX(1.6)"></div><h3>Distorcer</h3><p>Redimensione sempre de forma proporcional.</p></div>
+      <div class="card rv"><div class="stage"><img src="logos/neogrifo-simbolo-preta.svg" alt="" style="transform:rotate(-18deg)"></div><h3>Girar</h3><p>O grifo tem uma única orientação.</p></div>
+      <div class="card rv"><div class="stage"><img src="logos/neogrifo-simbolo-preta.svg" alt="" style="filter:invert(48%) sepia(90%) saturate(900%) hue-rotate(-10deg)"></div><h3>Mudar a cor</h3><p>Só preto, branco, azul e azul claro.</p></div>
+      <div class="card rv"><div class="stage" style="background:var(--preto)"><img src="logos/neogrifo-simbolo-azul.svg" alt=""></div><h3>Pouco contraste</h3><p>Azul escuro sobre preto some. No escuro, use branco ou azul claro.</p></div>
+      <div class="card rv"><div class="stage"><img src="logos/neogrifo-simbolo-preta.svg" alt="" style="filter:drop-shadow(6px 8px 4px rgba(0,0,0,.45))"></div><h3>Efeitos</h3><p>Sem sombra, brilho, contorno ou degradê.</p></div>
+      <div class="card rv"><div class="stage" style="background:repeating-linear-gradient(60deg,#c9b38a 0 14px,#7d8f6a 14px 28px,#d9d2c4 28px 42px)"><img src="logos/neogrifo-simbolo-preta.svg" alt=""></div><h3>Fundo poluído</h3><p>Aplique sobre área limpa ou use uma tarja sólida.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CORES -->
+<section id="cores" class="soft">
+  <div class="wrap">
+    <div class="kicker rv">04 · Cores</div>
+    <h2 class="rv">Preto e branco, com um ponto de azul</h2>
+    <p class="lead rv">Toque em uma cor para copiar o código. CMYK e Pantone são aproximações: confirme com a gráfica antes de imprimir.</p>
+    <div class="grid g4" id="swatches"></div>
+
+    <div class="use-block rv">
+      <h3>Quanto usar de cada cor</h3>
+      <p class="note">Em qualquer peça, a área se divide em três partes. <b>60%</b> é o fundo. <b>30%</b> é o conteúdo: textos, blocos e fotos. <b>10%</b> é o destaque em azul, para o que deve chamar o olhar.</p>
+      <div class="split">
+        <div class="mode">
+          <div class="mini" style="background:#fff;border:1px solid #E3E7EE"><span class="t" style="background:var(--preto);width:78%"></span><span class="t" style="background:var(--preto);width:56%"></span><span class="bx" style="background:var(--prata)"></span><span class="l" style="background:var(--cinza)"></span><span class="l" style="background:var(--cinza);width:64%"></span><i style="background:var(--azul)"></i></div>
+          <div class="legend"><b>Peça clara</b><span><em style="background:#fff;border:1px solid #D5DAE3"></em>60% fundo branco</span><span><em style="background:var(--preto)"></em>30% texto em preto, blocos em prata, apoio em cinza</span><span><em style="background:var(--azul)"></em>10% destaque em azul</span></div>
+        </div>
+        <div class="mode">
+          <div class="mini" style="background:var(--preto)"><span class="t" style="background:#fff;width:78%"></span><span class="t" style="background:#fff;width:56%"></span><span class="bx" style="background:var(--chumbo)"></span><span class="l" style="background:var(--prata)"></span><span class="l" style="background:var(--prata);width:64%"></span><i style="background:var(--azul-claro)"></i></div>
+          <div class="legend"><b>Peça escura</b><span><em style="background:var(--preto)"></em>60% fundo preto</span><span><em style="background:#fff;border:1px solid #D5DAE3"></em>30% texto em branco, blocos em chumbo, apoio em prata</span><span><em style="background:var(--azul-claro)"></em>10% destaque em azul claro</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="rv" style="margin-top:40px">
+      <h3>Combinações de texto e fundo</h3>
+      <p class="note" style="margin-bottom:14px">A nota mede quanto o texto se destaca do fundo, de 1 (invisível) a 21 (preto no branco). Para ler bem: 4,5 ou mais em texto e 3 ou mais em título grande (norma de acessibilidade WCAG).</p>
+      <div class="combos" id="combos"></div>
+    </div>
+  </div>
+</section>
+
+<!-- TIPOGRAFIA -->
+<section id="tipografia" class="dark">
+  <div class="wrap">
+    <div class="kicker rv">05 · Tipografia</div>
+    <h2 class="rv">Duas fontes, papéis bem definidos</h2>
+    <p class="lead rv">As duas são gratuitas no Google Fonts e devem estar instaladas em todas as máquinas da equipe.</p>
+    <div class="grid g2">
+      <div class="type-spec rv">
+        <div class="kicker" style="margin:0">Títulos</div>
+        <div class="big f-mich">Aa</div>
+        <h3 class="f-mich" style="font-weight:400;font-size:20px">Michroma</h3>
+        <p class="chars f-mich">ABCDEFGHIJKLMNOPQRSTUVWXYZ 0123456789</p>
+        <p class="note" style="margin-top:14px">Só em título, número de seção e assinatura. Sempre em caixa alta, com 12 pt ou mais e nunca em texto corrido. É uma fonte larga: confira se o título cabe em uma linha.</p>
+      </div>
+      <div class="type-spec rv">
+        <div class="kicker" style="margin:0">Texto</div>
+        <div class="big" style="font-weight:600">Aa</div>
+        <h3 style="font-size:20px">Plus Jakarta Sans</h3>
+        <p class="chars">ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 0123456789 ÁÃÇÉÍÕÚ</p>
+        <p class="note" style="margin-top:14px">Texto corrido, proposta, relatório, legenda e apresentação. Pesos Regular, Medium, SemiBold e Bold. Itálico só em citação e legenda.</p>
+      </div>
+    </div>
+    <div class="scale rv">
+      <div><span class="lv">Display</span><span class="f-mich" style="font-size:clamp(20px,3.4vw,32px)">Neogrifo</span><span class="sz">40 pt</span></div>
+      <div><span class="lv">Título</span><span class="f-mich" style="font-size:clamp(16px,2.4vw,22px)">Título de seção</span><span class="sz">26 pt</span></div>
+      <div><span class="lv">Subtítulo</span><span style="font-weight:700;font-size:17px">Subtítulo em Plus Jakarta Bold</span><span class="sz">16 pt</span></div>
+      <div><span class="lv">Corpo</span><span style="font-size:15px">Texto corrido, entrelinha 1,6.</span><span class="sz">14 pt</span></div>
+      <div><span class="lv">Etiqueta</span><span style="font-weight:700;font-size:11px;letter-spacing:.14em;text-transform:uppercase">Etiqueta em caixa alta</span><span class="sz">10 pt</span></div>
+    </div>
+    <p class="note rv" style="margin-top:14px">Tamanhos de referência para documentos e apresentações. Nenhum texto de leitura abaixo de 12 pt.</p>
+  </div>
+</section>
+
+<!-- IMAGEM -->
+<section id="imagem" class="dark" style="padding-top:0">
+  <div class="wrap">
+    <div class="kicker rv">06 · Imagem</div>
+    <h2 class="rv">Direção de foto e vídeo</h2>
+    <p class="lead rv">Vale para o conteúdo da própria Neogrifo: posts, site, propostas e vídeos da agência. Nos projetos de clientes, segue o guia de marca de cada cliente.</p>
+    <div class="grid g4">
+      <div class="card art rv"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg></div><h3>Luz</h3><p>Contraste alto, sombra definida e direção clara.</p><p class="avoid">Evitar flash direto e luz chapada.</p></div>
+      <div class="card art rv"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1 0 1.5-.7 1.5-1.5 0-.4-.2-.8-.4-1-.3-.3-.4-.6-.4-1 0-.8.7-1.5 1.5-1.5H16a5 5 0 0 0 5-5c0-4.4-4-8-9-8z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10.5" cy="7.5" r="1"/><circle cx="15" cy="7.5" r="1"/></svg></div><h3>Cor</h3><p>Tratamento neutro, sombras frias discretas e pele fiel.</p><p class="avoid">Evitar filtro saturado e o look laranja e azul.</p></div>
+      <div class="card art rv"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M9 5v14M15 5v14M3 10h18M3 14h18"/></svg></div><h3>Enquadramento</h3><p>Composição limpa, um assunto por quadro, respiro nas bordas.</p><p class="avoid">Evitar fundo poluído e plano sem foco.</p></div>
+      <div class="card art rv"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></div><h3>Assunto</h3><p>Pessoas reais trabalhando, detalhes do processo, o ambiente do cliente.</p><p class="avoid">Evitar foto posada e artificial.</p></div>
+    </div>
+    <div class="banner rv"><span style="color:var(--azul-claro);font-size:20px">●</span><span>Prioridade para imagem própria. Banco gratuito (como o Pexels) e imagem feita com IA podem entrar quando servirem à mensagem, sem cara de banco, com licença conferida e seguindo as regras de cada rede para conteúdo de IA.</span></div>
+  </div>
+</section>
+
+<!-- VÍDEO -->
+<section id="video" class="dark" style="padding-top:0">
+  <div class="wrap">
+    <div class="kicker rv">07 · Vídeo</div>
+    <h2 class="rv">Vídeos da Neogrifo</h2>
+    <p class="lead rv">Os elementos de marca abaixo são só dos vídeos da própria agência. Vídeo de cliente leva a identidade do cliente, definida num guia de conteúdo montado para cada um.</p>
+    <div class="grid g2" style="align-items:start">
+      <div class="rv">
+        <div class="frame" id="frame">
+          <div class="safe"></div>
+          <img class="wm" src="logos/neogrifo-simbolo-branca.svg" alt="">
+          <div class="lt"><div class="n">Nome Sobrenome</div><div class="c">Cargo na empresa</div></div>
+        </div>
+        <button class="replay" id="replay">Ver a entrada de novo</button>
+      </div>
+      <div class="grid" style="gap:12px">
+        <div class="card rv"><h3>Vinheta de abertura</h3><p>Até 1,5 s. Grifo branco sobre preto, entrada seca, sem som exagerado.</p></div>
+        <div class="card rv"><h3>Vinheta de encerramento</h3><p>Até 2,5 s. Logo lateral branco e o @ da agência, sobre preto.</p></div>
+        <div class="card rv"><h3>Legenda de nome</h3><p>Nome em Plus Jakarta Bold, cargo em Medium azul claro. Sem caixa colorida atrás.</p></div>
+        <div class="card rv"><h3>Marca d'água</h3><p>Símbolo branco a 40%, canto superior direito, 4% da altura do quadro. Só em vídeo da Neogrifo e em trecho de portfólio, nunca na entrega ao cliente.</p></div>
+      </div>
+    </div>
+    <h3 class="rv" style="margin-top:44px;font-family:var(--t-display);font-weight:400;text-transform:uppercase;letter-spacing:.04em">Padrão técnico de produção</h3><p class="note rv" style="margin-bottom:0">Vale para todos os projetos, da agência e de clientes, salvo pedido diferente do cliente.</p>
+    <div class="specs" style="margin-top:18px">
+      <div class="card rv"><h3>Horizontal</h3><ul><li>Full HD ou 4K, conforme o projeto</li><li>30 fps padrão</li><li>60 fps para câmera lenta</li><li>24 fps para visual de cinema</li><li>Obturador 1/60 em luz artificial</li></ul></div>
+      <div class="card rv"><h3>Vertical</h3><ul><li>1080 × 1920</li><li>30 fps</li><li>H.264, áudio AAC 48 kHz</li><li>Texto longe do topo e da base, onde a rede cobre</li></ul></div>
+      <div class="card rv"><h3>Áudio e cor</h3><ul><li>Volume −14 LUFS</li><li>Pico máximo −1 dBTP</li><li>Trilha e efeitos licenciados</li></ul></div>
+      <div class="card rv"><h3>Arquivo</h3><ul><li>AAAA-MM-DD Cliente Projeto V#</li><li>Master sem marca d'água</li><li>Entrega na pasta 03 Entrega e Aprovação de Clientes</li></ul></div>
+    </div>
+    <h3 class="rv" style="margin-top:44px;font-family:var(--t-display);font-weight:400;text-transform:uppercase;letter-spacing:.04em">Guarda do material</h3>
+    <p class="note rv" style="margin-bottom:18px">Prazos mínimos contados a partir da entrega final. O cliente recebe o master na entrega e fica responsável pela própria cópia.</p>
+    <div class="grid g3 keep">
+      <div class="card rv"><b>60 dias</b><h3>Bruto completo</h3><p>Tudo o que foi gravado. Cobre o prazo de ajustes.</p></div>
+      <div class="card rv"><b>6 meses</b><h3>Seleção</h3><p>Melhores tomadas e imagens de apoio que podem ser reaproveitadas.</p></div>
+      <div class="card rv"><b>12 meses</b><h3>Master e projeto</h3><p>Vídeo final sem marca d'água e o projeto de edição.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- APLICAÇÕES -->
+<section id="aplicacoes">
+  <div class="wrap">
+    <div class="kicker rv">08 · Aplicações</div>
+    <h2 class="rv">A marca no dia a dia</h2>
+    <p class="lead rv">Exemplos de referência para orientar o desenho. Os modelos finais ficam na pasta Marketing da Agência, no Drive.</p>
+    <div class="grid apps">
+      <div class="rv a-sig"><div class="mock"><div class="sig"><img src="logos/neogrifo-simbolo-preta.svg" alt=""><div><div class="nm">Sérgio Nogueira Blaso</div><div class="cg">Direção estratégica</div><div class="ct">contato@neogrifo.com.br</div><div class="ct">neogrifo.com.br</div></div></div></div><h3>Assinatura de e-mail</h3><p class="note">Símbolo preto, nome em Bold, cargo em azul. Sem banner nem frase.</p></div>
+      <div class="rv a-card"><div class="mock"><div class="card-biz"><div class="f"><img src="logos/neogrifo-lateral-branca.svg" alt=""></div><div class="v"><img class="corner" src="logos/neogrifo-simbolo-azul.svg" alt=""><b>Sérgio Nogueira Blaso</b><span>Direção estratégica</span><span class="c2">(32) 9 0000-0000</span><span class="c2">contato@neogrifo.com.br</span><span style="color:var(--azul);font-weight:700">neogrifo.com.br</span></div></div></div><h3>Cartão de visita</h3><p class="note">90 × 50 mm, papel fosco 350 g. Frente preta com o logo completo, verso branco com o contato.</p></div>
+      <div class="rv"><div class="mock"><div class="cover"><img src="logos/neogrifo-lateral-preta.svg" alt="" class="cv-logo"><div><div class="sm">PROPOSTA COMERCIAL</div><div class="cl">CLÍNICA<br>EXEMPLO</div><div class="ln"></div></div><div class="sm">Barbacena · dezembro de 2026</div></div></div><h3>Capa de proposta</h3><p class="note">A4 branco, logo completo no topo e o nome do cliente em destaque.</p></div>
+      <div class="rv"><div class="mock"><div class="avatar"><img src="logos/neogrifo-simbolo-branca.svg" alt=""></div></div><h3>Perfil nas redes</h3><p class="note">Aqui o símbolo, porque o nome da conta já aparece ao lado.</p></div>
+    </div>
+    <p class="note rv" style="margin-top:18px">Papelaria com e-mail e site só vai para a gráfica depois que o domínio neogrifo.com.br estiver ativo.</p>
+  </div>
+</section>
+
+<!-- CHECKLIST -->
+<section id="checklist" class="soft">
+  <div class="wrap" style="max-width:760px">
+    <div class="kicker rv">09 · Antes de publicar</div>
+    <h2 class="rv">Checklist da peça</h2>
+    <p class="lead rv" style="margin-bottom:16px">Confira antes de publicar, enviar ou imprimir. Se um item falhar, a peça não sai.</p>
+    <div class="progress rv"><div id="bar"></div></div>
+    <div class="check rv" id="check">
+      <label><input type="checkbox">O logo é o arquivo oficial, sem distorção nem recriação.</label>
+      <label><input type="checkbox">A área de respiro está livre nos quatro lados.</label>
+      <label><input type="checkbox">As cores são da paleta, com o azul certo para o fundo.</label>
+      <label><input type="checkbox">O azul ocupa no máximo 10% da peça.</label>
+      <label><input type="checkbox">Michroma só em título, em caixa alta e com 12 pt ou mais.</label>
+      <label><input type="checkbox">O texto foi revisado: acentuação, pontuação, sem exagero e sem emoji.</label>
+      <label><input type="checkbox">A imagem é própria ou, se vier de banco ou de IA, tem licença conferida e segue as regras da rede.</label>
+      <label><input type="checkbox">O arquivo segue o padrão de nome: documento como "Tipo - mês/ano - Neogrifo", vídeo como "AAAA-MM-DD Cliente Projeto V#".</label>
+    </div>
+  </div>
+</section>
+
+<!-- ARQUIVOS -->
+<section id="arquivos" class="dark">
+  <div class="wrap">
+    <div class="kicker rv">10 · Arquivos</div>
+    <h2 class="rv">Baixe os logos oficiais</h2>
+    <p class="lead rv">SVG para site, gráfica e edição. PNG para Google Docs, Slides e redes sociais.</p>
+    <div class="dl" id="dl"></div>
+    <p class="note rv" style="margin-top:18px">Fontes: <a href="https://fonts.google.com/specimen/Michroma" target="_blank" rel="noopener">Michroma</a> e <a href="https://fonts.google.com/specimen/Plus+Jakarta+Sans" target="_blank" rel="noopener">Plus Jakarta Sans</a>, no Google Fonts.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img src="logos/neogrifo-lateral-branca.svg" alt="Neogrifo Studio">
+    <span>Manual de Identidade Visual · dez/2026 · Uso interno. Missão, visão e valores: documento Plataforma de Marca, pasta 03 Marketing da Agência no Drive.</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // Cores
+  var cores=[
+    {n:'Preto Neogrifo',hex:'#090A0D',rgb:'9 · 10 · 13',cmyk:'60 · 40 · 40 · 100 (preto rico)',u:'Fundo escuro dominante. Capas e peças institucionais.'},
+    {n:'Chumbo',hex:'#1A1D24',rgb:'26 · 29 · 36',u:'Superfície sobre o preto. Cartões e blocos.'},
+    {n:'Branco',hex:'#FFFFFF',rgb:'255 · 255 · 255',u:'Fundo claro padrão de documento e proposta.',light:1},
+    {n:'Prata',hex:'#E2E8F0',rgb:'226 · 232 · 240',u:'Superfície sobre o branco. Cartões e destaques.',light:1},
+    {n:'Azul Neogrifo',hex:'#373494',rgb:'55 · 52 · 148',cmyk:'63 · 65 · 0 · 42',p:'2745 C',u:'Destaque sobre fundo claro.'},
+    {n:'Azul Claro',hex:'#7470DB',rgb:'116 · 112 · 219',cmyk:'47 · 49 · 0 · 14',p:'2725 C',u:'Destaque sobre fundo escuro.'},
+    {n:'Cinza Médio',hex:'#6B7280',rgb:'107 · 114 · 128',cmyk:'16 · 11 · 0 · 50',p:'Cool Gray 9 C',u:'Texto secundário e legenda.'}
+  ];
+  var sw=document.getElementById('swatches');
+  cores.forEach(function(c){
+    var b=document.createElement('button');b.className='swatch rv';b.type='button';
+    b.setAttribute('aria-label','Copiar '+c.n+' '+c.hex);
+    b.innerHTML='<span class="chip-c'+(c.light?' lightc':'')+'" style="display:block;background:'+c.hex+(c.light?';border-bottom:1px solid #E3E7EE':'')+'"><span>Copiar</span></span>'+
+      '<span class="d" style="display:block"><span class="nm-c">'+c.n+'</span><span class="codes" style="display:block"><b>'+c.hex+'</b><br>RGB '+c.rgb+(c.cmyk?'<br>CMYK '+c.cmyk:'')+(c.p?'<br>Pantone '+c.p:'')+'</span><span class="use" style="display:block">'+c.u+'</span></span>';
+    b.onclick=function(){copy(c.hex,c.n)};sw.appendChild(b);
+  });
+  var combos=[
+    ['#090A0D','#FFFFFF','Preto sobre branco','Texto padrão no claro','19,8','ok','Ótimo','1px solid #E3E7EE'],
+    ['#6B7280','#FFFFFF','Cinza sobre branco','Texto de apoio','4,8','ok','Bom','1px solid #E3E7EE'],
+    ['#373494','#FFFFFF','Azul sobre branco','Destaque no claro','10,1','ok','Ótimo','1px solid #E3E7EE'],
+    ['#FFFFFF','#373494','Branco sobre azul','Botão e selo','10,1','ok','Ótimo',''],
+    ['#FFFFFF','#090A0D','Branco sobre preto','Texto padrão no escuro','19,8','ok','Ótimo',''],
+    ['#E2E8F0','#1A1D24','Prata sobre chumbo','Texto em bloco escuro','13,7','ok','Ótimo',''],
+    ['#7470DB','#090A0D','Azul claro sobre preto','Destaque no escuro','4,8','ok','Bom',''],
+    ['#373494','#090A0D','Azul sobre preto','Nunca usar','2,0','no','Ilegível','']
+  ];
+  document.getElementById('combos').innerHTML=combos.map(function(c){
+    return '<div class="combo" style="color:'+c[0]+';background:'+c[1]+(c[7]?';border:'+c[7]:'')+'"><span class="s">'+c[2]+'</span><span class="m"><span>'+c[3]+'</span><span class="bd '+c[5]+'">'+c[6]+' · '+c[4]+'</span></span></div>';
+  }).join('');
+
+  var t=document.getElementById('toast'),tt;
+  function toast(m){t.textContent=m;t.classList.add('show');clearTimeout(tt);tt=setTimeout(function(){t.classList.remove('show')},1800)}
+  function copy(v,n){
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(v).then(function(){toast(n+' '+v+' copiado')},function(){toast('Copie manualmente: '+v)})}
+    else{toast('Copie manualmente: '+v)}
+  }
+
+  // Alternar fundo dos logos
+  document.querySelectorAll('.toggle button').forEach(function(btn){
+    btn.onclick=function(){
+      document.querySelectorAll('.toggle button').forEach(function(x){x.classList.toggle('on',x===btn);x.setAttribute('aria-pressed',x===btn)});
+      var dark=btn.dataset.bg==='dark';
+      document.querySelectorAll('#logo .logo-stage').forEach(function(s){
+        s.classList.toggle('stage-dark',dark);s.classList.toggle('stage-light',!dark);
+        var i=s.querySelector('img');i.src=dark?i.dataset.dark:i.dataset.light;
+      });
+    };
+  });
+
+  // Downloads
+  var vers=[['lateral','Lateral'],['vertical','Vertical'],['simbolo','Símbolo']],
+      tons=[['preta','Preta','#F5F7FA'],['branca','Branca','#090A0D'],['azul','Azul','#F5F7FA'],['azul-claro','Azul claro','#090A0D']],
+      dl=document.getElementById('dl');
+  vers.forEach(function(v){
+    var set=document.createElement('div');set.className='set rv';
+    var h='<h3>'+v[1]+'</h3><div class="tiles">';
+    tons.forEach(function(c){var f='logos/neogrifo-'+v[0]+'-'+c[0];
+      h+='<div class="tile"><div class="pv" style="background:'+c[2]+'"><img src="'+f+'.svg" alt="'+v[1]+' '+c[1]+'"></div><div class="bt"><span>'+c[1]+'</span><span><a href="'+f+'.svg" download>SVG</a><a href="'+f+'.png" download>PNG</a></span></div></div>';
+    });
+    set.innerHTML=h+'</div>';dl.appendChild(set);
+  });
+
+  // Checklist
+  var boxes=document.querySelectorAll('#check input'),bar=document.getElementById('bar');
+  boxes.forEach(function(b){b.onchange=function(){
+    var n=[].filter.call(boxes,function(x){return x.checked}).length;
+    bar.style.width=(n/boxes.length*100)+'%';
+    if(n===boxes.length)toast('Peça liberada');
+  }});
+
+  // Grifo da abertura: desenha ao entrar na tela e repete ao voltar para o topo
+  var gf=document.querySelector('.grifo'),hero=document.getElementById('inicio'),last=0,away=true;
+  function goGrifo(){gf.classList.remove('go');void gf.getBoundingClientRect();gf.classList.add('go');last=Date.now()}
+  gf.addEventListener('click',goGrifo);gf.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();goGrifo()}});
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){es.forEach(function(e){
+      if(e.intersectionRatio>=.5&&away&&document.visibilityState==='visible'&&Date.now()-last>6000){away=false;setTimeout(goGrifo,200)}
+      else if(e.intersectionRatio<.1){away=true}
+    })},{threshold:[0,.1,.5]}).observe(hero);
+    document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible'&&hero.getBoundingClientRect().bottom>innerHeight/2&&Date.now()-last>6000)goGrifo()});
+  }else{goGrifo()}
+
+  // Legenda de nome
+  var fr=document.getElementById('frame');
+  document.getElementById('replay').onclick=function(){fr.classList.remove('play');void fr.offsetWidth;fr.classList.add('play')};
+
+  // Revelação ao rolar e menu ativo
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){
+      if(e.isIntersecting){e.target.classList.add('in');if(e.target===fr)fr.classList.add('play');io.unobserve(e.target)}
+    })},{threshold:.05});
+    document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});io.observe(fr);
+    var links={};document.querySelectorAll('nav.top ul a').forEach(function(a){links[a.getAttribute('href').slice(1)]=a});
+    var so=new IntersectionObserver(function(es){es.forEach(function(e){
+      if(e.isIntersecting&&links[e.target.id]){
+        Object.keys(links).forEach(function(k){links[k].classList.remove('on')});
+        links[e.target.id].classList.add('on');
+        var a=links[e.target.id],ul=a.closest('ul');ul.scrollTo({left:a.offsetLeft-ul.clientWidth/2+a.offsetWidth/2,behavior:'smooth'});
+      }
+    })},{rootMargin:'-45% 0px -50% 0px'});
+    document.querySelectorAll('section[id]').forEach(function(s){so.observe(s)});
+  }else{document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in')});fr.classList.add('play')}
+})();
+</script>
+</body>
+</html>
